@@ -1,12 +1,32 @@
-# React + Vite
+# Resume AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application de création de CV avec suggestions de contenu générées par IA.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Connexion avec Clerk et tableau de bord des CV
+- Formulaires : profil, expériences, formation, compétences et langues
+- Suggestions de texte avec Gemini
+- Aperçu en direct, choix de la couleur, impression et partage
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React, React Router, Clerk, Strapi, Gemini, Tailwind CSS, Radix UI.
+
+## Installation
+
+Créer un fichier `.env.local` :
+
+```
+VITE_CLERK_PUBLISHABLE_KEY=
+VITE_GEMINI_API_KEY=
+VITE_STRAPI_API_URL=http://localhost:1337/api
+VITE_STRAPI_API_KEY=
+```
+
+Puis :
+
+```bash
+npm install
+npm run dev
+```
